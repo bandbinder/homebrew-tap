@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://bandbinder.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://bandbinder.com/assets/bandbinder-wordmark-dark-header.webp">
+      <img src="https://bandbinder.com/assets/bandbinder-wordmark-light-header.webp" alt="BandBinder" width="220">
+    </picture>
+  </a>
+</p>
+
 # BandBinder for macOS, via Homebrew
 
 BandBinder keeps your charts, setlists and rehearsal notes in one place - solo or whole bands.
@@ -6,6 +15,13 @@ on every device you own, forever: no ads, no song limit, custom charts, fully of
 Performance Mode, import and export anytime.
 
 More at [bandbinder.com](https://bandbinder.com).
+
+<p align="center">
+  <img src="https://bandbinder.com/assets/screenshots/song-library@2x.webp" alt="The BandBinder song library, a grid of songs with cover art, key and tempo" height="300">
+  &nbsp;
+  <img src="https://bandbinder.com/assets/screenshots/chart-view-chords@2x.webp" alt="A BandBinder chart with chords above the lyrics" height="300">
+</p>
+<p align="center"><sub>Your song library, and a chart with the chords above the lyrics.</sub></p>
 
 ## Install
 
