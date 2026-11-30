@@ -21,29 +21,37 @@ More at [bandbinder.com](https://bandbinder.com).
   &nbsp;
   <img src="https://bandbinder.com/assets/screenshots/chart-view-chords@2x.webp" alt="A BandBinder chart with chords above the lyrics" height="300">
 </p>
-<p align="center"><sub>Your song library, and a chart with the chords above the lyrics.</sub></p>
 
 ## Install
 
-Open the Terminal app, paste this line and press Return:
+Rather not use Terminal? Download the installer from
+[bandbinder.com/download](https://bandbinder.com/download/) instead. It is the same app.
+
+With Homebrew, open the Terminal app, paste this line and press Return:
 
 ```sh
 brew install --cask bandbinder/tap/bandbinder
 ```
 
-BandBinder appears in your Applications folder. Open it like any other app.
+BandBinder appears in your Applications folder. Open it like any other app. The first
+time, macOS asks whether to open an app downloaded from the internet: click **Open**.
 
-Needs macOS 13 (Ventura) or later.
+Needs macOS 13 (Ventura) or later. If Terminal says `brew: command not found`, see
+[New to Homebrew?](#new-to-homebrew) below.
 
 ## Update
+
+Quit BandBinder first, then:
 
 ```sh
 brew upgrade --cask bandbinder/tap/bandbinder
 ```
 
-Your songs and setlists are untouched by an update.
+An update keeps your songs and setlists.
 
 ## Uninstall
+
+Quit BandBinder first, then:
 
 ```sh
 brew uninstall --cask bandbinder/tap/bandbinder
@@ -57,8 +65,9 @@ To remove the app **and delete your library**, add `--zap`:
 brew uninstall --cask --zap bandbinder/tap/bandbinder
 ```
 
-This deletes the folder `~/Library/Application Support/app.bandbinder`. It cannot be undone.
-Export your songs first if you might want them back.
+This moves your library folder, `~/Library/Application Support/app.bandbinder`, to the
+Trash. Once you empty the Trash, it is gone for good. Export your songs first if you might
+want them back.
 
 ## New to Homebrew?
 
@@ -66,9 +75,6 @@ Export your songs first if you might want them back.
   `brew` command is not found, set it up first at [brew.sh](https://brew.sh).
 - A **tap** is a list of software that a maker publishes for Homebrew. This page is ours.
 - A **cask** is Homebrew's word for a regular Mac app, like BandBinder.
-
-Rather not use Terminal? Download the installer from
-[bandbinder.com/download](https://bandbinder.com/download/). It is the same app.
 
 ## Help
 
