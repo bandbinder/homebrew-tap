@@ -1,13 +1,13 @@
 cask "bandbinder" do
-  version "1.7.4"
-  sha256 "9f7b1659d8858d7df2be904d7e3f2c3a8e2a6fd25246844f2b6193e88bac0929"
+  version "1.8.0"
+  sha256 "7f80b45004595fcb1fc42973b71014493fa2fec23c5b193c503753b00ed476fb"
 
   url "https://download.bandbinder.app/releases/#{version}/BandBinder-macos.dmg"
   name "BandBinder"
   desc "Lyrics, chords, setlists and rehearsal notes for solo musicians and bands"
   homepage "https://bandbinder.com"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "BandBinder.app"
 
