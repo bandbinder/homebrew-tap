@@ -1,6 +1,6 @@
 cask "bandbinder" do
-  version "1.8.0"
-  sha256 "7f80b45004595fcb1fc42973b71014493fa2fec23c5b193c503753b00ed476fb"
+  version "1.8.1"
+  sha256 "cc88dd1b50c84290dd23d29c1eae3dd8b45b8adecdfa85d1c1825d00053ebf17"
 
   url "https://download.bandbinder.app/releases/#{version}/BandBinder-macos.dmg"
   name "BandBinder"
